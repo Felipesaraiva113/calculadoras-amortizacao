@@ -1,0 +1,1 @@
+Programas desenvolvidso para automatizar cálculos de amortização em regime de juros compostos. Implementam os sistemas SAC (Sistema de Amortização Constante) e PRICE (Sistema Francês), gerando o detalhamento completo de parcelas, juros e saldo devedor.
